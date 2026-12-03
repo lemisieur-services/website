@@ -11,6 +11,10 @@ is used as the page's description for search engines. Each link has a `title`,
 or remove entries as needed. Use full URLs such as `https://example.com`, or a
 `mailto:` URL for email.
 
+The LinkedIn, Threads, YouTube, and Apple Music URLs are placeholders. Replace
+the `example.com` URLs in `_data/links.yml` with your profile URLs and update
+their labels before publishing.
+
 `avatar` controls the profile image and browser icon; it defaults to your GitHub
 avatar, which updates when you change it on GitHub. Remove `avatar` to show the
 configured `initials` and the default browser icon instead.

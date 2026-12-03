@@ -1,5 +1,5 @@
-name: lemisieur
-initials: LM
+name: J-F
+initials: JF
 avatar: https://github.com/lemisieur.png
 bio: A place to find me and what I'm working on.
 
@@ -9,11 +9,27 @@ links:
     url: https://github.com/lemisieur
     label: Profile
     icon: /assets/icons/code.svg
-  - title: lemisieur services
-    description: Explore the organization on GitHub.
-    url: https://github.com/lemisieur-services
-    label: Organization
-    icon: /assets/icons/projects.svg
+  # Replace the example.com URLs below with your actual profile links.
+  - title: LinkedIn
+    description: Connect with me on LinkedIn.
+    url: https://example.com/linkedin
+    label: Placeholder
+    icon: /assets/icons/linkedin.svg
+  - title: Threads
+    description: Follow me on Threads.
+    url: https://example.com/threads
+    label: Placeholder
+    icon: /assets/icons/threads.svg
+  - title: YouTube
+    description: Watch my videos on YouTube.
+    url: https://example.com/youtube
+    label: Placeholder
+    icon: /assets/icons/video.svg
+  - title: Apple Music
+    description: Listen with me on Apple Music.
+    url: https://example.com/apple-music
+    label: Placeholder
+    icon: /assets/icons/music.svg
 
   # Add more links like this:
   # - title: Say hello
