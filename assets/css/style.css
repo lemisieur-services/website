@@ -16,6 +16,7 @@ body {
   margin: 0;
   min-width: 280px;
   min-height: 100vh;
+  min-height: 100svh;
   isolation: isolate;
   background: #09090b;
 }
@@ -72,25 +73,6 @@ img.avatar {
   display: block;
 }
 
-.eyebrow {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 9px;
-  margin: 0 0 19px;
-  color: #bcbcc9;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: .14em;
-  text-transform: uppercase;
-}
-
-.eyebrow-line {
-  width: 20px;
-  height: 1px;
-  background: #bcbcc9;
-}
-
 h1 {
   margin: 0;
   font-family: Georgia, "Times New Roman", serif;
@@ -103,13 +85,6 @@ h1 {
 h1 span {
   color: #d6d6e5;
   font-style: italic;
-}
-
-.intro-copy {
-  margin: 24px auto 0;
-  color: #aaaab5;
-  font-size: 16px;
-  line-height: 1.7;
 }
 
 .links h2 {
@@ -229,16 +204,93 @@ h1 span {
 @media (max-width: 540px) {
   .page {
     width: calc(100% - 36px);
-    padding: 56px 0;
+    padding: 28px 0;
   }
 
   .intro {
-    margin-bottom: 48px;
+    margin-bottom: 30px;
+  }
+
+  .avatar {
+    width: 76px;
+    height: 76px;
+    margin-bottom: 22px;
+    border-radius: 22px;
+  }
+
+  h1 {
+    font-size: clamp(32px, 9vw, 40px);
+  }
+
+  h1 br {
+    display: none;
+  }
+
+  .links h2 {
+    margin-bottom: 12px;
   }
 
   .link-card {
     gap: 13px;
-    padding: 18px 15px;
+    min-height: 72px;
+    padding: 12px 15px;
+  }
+
+  .link-content {
+    gap: 4px;
+  }
+
+  .link-label {
+    display: none;
+  }
+}
+
+@media (min-width: 541px) and (max-height: 500px) {
+  .page {
+    width: min(100% - 40px, 740px);
+    padding: 20px 0;
+  }
+
+  .intro {
+    display: grid;
+    grid-template-columns: 76px 1fr;
+    column-gap: 20px;
+    align-items: center;
+    margin-bottom: 24px;
+    text-align: left;
+  }
+
+  .avatar {
+    width: 76px;
+    height: 76px;
+    margin: 0;
+    border-radius: 22px;
+  }
+
+  h1 {
+    font-size: 36px;
+  }
+
+  h1 br {
+    display: none;
+  }
+
+  .links h2 {
+    margin-bottom: 12px;
+  }
+
+  .link-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .link-card {
+    gap: 12px;
+    min-height: 72px;
+    padding: 12px;
+  }
+
+  .link-content {
+    gap: 4px;
   }
 
   .link-label {
