@@ -16,6 +16,7 @@ body {
   margin: 0;
   min-width: 280px;
   min-height: 100vh;
+  min-height: 100svh;
   isolation: isolate;
   background: #09090b;
 }
@@ -229,16 +230,115 @@ h1 span {
 @media (max-width: 540px) {
   .page {
     width: calc(100% - 36px);
-    padding: 56px 0;
+    padding: 28px 0;
   }
 
   .intro {
-    margin-bottom: 48px;
+    margin-bottom: 30px;
+  }
+
+  .avatar {
+    width: 76px;
+    height: 76px;
+    margin-bottom: 22px;
+    border-radius: 22px;
+  }
+
+  .eyebrow {
+    margin-bottom: 10px;
+  }
+
+  h1 {
+    font-size: clamp(32px, 9vw, 40px);
+  }
+
+  h1 br {
+    display: none;
+  }
+
+  .intro-copy {
+    margin-top: 12px;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .links h2 {
+    margin-bottom: 12px;
   }
 
   .link-card {
     gap: 13px;
-    padding: 18px 15px;
+    min-height: 72px;
+    padding: 12px 15px;
+  }
+
+  .link-content {
+    gap: 4px;
+  }
+
+  .link-label {
+    display: none;
+  }
+}
+
+@media (min-width: 541px) and (max-height: 500px) {
+  .page {
+    width: min(100% - 40px, 740px);
+    padding: 20px 0;
+  }
+
+  .intro {
+    display: grid;
+    grid-template-columns: 76px 1fr;
+    column-gap: 20px;
+    align-items: center;
+    margin-bottom: 24px;
+    text-align: left;
+  }
+
+  .avatar {
+    grid-row: 1 / 4;
+    width: 76px;
+    height: 76px;
+    margin: 0;
+    border-radius: 22px;
+  }
+
+  .eyebrow {
+    justify-content: flex-start;
+    margin-bottom: 6px;
+  }
+
+  h1 {
+    font-size: 36px;
+  }
+
+  h1 br {
+    display: none;
+  }
+
+  .intro-copy {
+    margin: 8px 0 0;
+    font-size: 15px;
+    line-height: 1.4;
+  }
+
+  .links h2 {
+    margin-bottom: 12px;
+  }
+
+  .link-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .link-card {
+    gap: 12px;
+    min-height: 72px;
+    padding: 12px;
+  }
+
+  .link-content {
+    gap: 4px;
   }
 
   .link-label {
