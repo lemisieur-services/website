@@ -10,6 +10,15 @@ links. Each link has a `title`, `description`, `url`, and short `label`. Links
 appear in the order listed; add or remove entries as needed. Use full URLs such
 as `https://example.com`, or a `mailto:` URL for email.
 
+`avatar` controls the profile image and browser icon; it defaults to your GitHub
+avatar, which updates when you change it on GitHub. Remove `avatar` to show the
+configured `initials` and the default browser icon instead.
+
+Each link can also have an optional `icon` pointing to an image. Use an HTTPS
+URL or a site-relative path such as `/assets/icons/mail.svg`. Add your own
+images under `assets/icons/`, or use the included icons. Links without an icon
+show their position in the list instead. Local avatar paths work the same way.
+
 The appearance lives in [`assets/css/style.css`](assets/css/style.css), and the
 page template is [`index.html`](index.html).
 
