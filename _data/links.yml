@@ -1,0 +1,20 @@
+name: lemisieur
+initials: LM
+eyebrow: A little corner of the internet
+bio: A place to find me and what I'm working on.
+
+links:
+  - title: GitHub
+    description: Find me and my projects on GitHub.
+    url: https://github.com/lemisieur
+    label: Profile
+  - title: lemisieur services
+    description: Explore the organization on GitHub.
+    url: https://github.com/lemisieur-services
+    label: Organization
+
+  # Add more links like this:
+  # - title: Say hello
+  #   description: Get in touch by email.
+  #   url: mailto:hello@example.com
+  #   label: Email
