@@ -21,61 +21,43 @@
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   </head>
   <body>
-    <div class="page">
-      <header class="topbar">
-        <a class="wordmark" href="{{ '/' | relative_url }}" aria-label="{{ site.data.links.name | escape }} home">
-          <svg class="wordmark-symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/></svg>
-          <span>{{ site.data.links.name | escape }}</span>
-        </a>
-        <span class="topbar-note"><span class="status-dot"></span> Personal links</span>
-      </header>
+    <main class="page">
+      <section class="intro" aria-labelledby="page-title">
+        {% if avatar_url %}
+        <img class="avatar" src="{{ avatar_url | escape }}" width="96" height="96" alt="">
+        {% else %}
+        <div class="avatar" aria-hidden="true">{{ site.data.links.initials | escape }}</div>
+        {% endif %}
+        <p class="eyebrow"><span class="eyebrow-line"></span>{{ site.data.links.eyebrow | escape }}</p>
+        <h1 id="page-title">Hello, I'm<br><span>{{ site.data.links.name | escape }}.</span></h1>
+        <p class="intro-copy">{{ site.data.links.bio | escape }}</p>
+      </section>
 
-      <main>
-        <section class="intro" aria-labelledby="page-title">
-          {% if avatar_url %}
-          <img class="avatar" src="{{ avatar_url | escape }}" width="96" height="96" alt="">
-          {% else %}
-          <div class="avatar" aria-hidden="true">{{ site.data.links.initials | escape }}</div>
-          {% endif %}
-          <p class="eyebrow"><span class="eyebrow-line"></span>{{ site.data.links.eyebrow | escape }}</p>
-          <h1 id="page-title">Hello, I'm<br><span>{{ site.data.links.name | escape }}.</span></h1>
-          <p class="intro-copy">{{ site.data.links.bio | escape }}</p>
-        </section>
-
-        <section class="links" aria-labelledby="links-title">
-          <div class="section-heading">
-            <h2 id="links-title">Find me online</h2>
-            <span>THE SHORT LIST <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M9 19h10V9"/></svg></span>
-          </div>
-          <div class="link-list">
-            {% for link in site.data.links.links %}
-            <a class="link-card" href="{{ link.url | escape }}">
-              {% if link.icon %}
-                {% if link.icon contains '://' %}
-                  {% assign icon_url = link.icon %}
-                {% else %}
-                  {% assign icon_url = link.icon | relative_url %}
-                {% endif %}
-              <span class="link-icon" aria-hidden="true"><img src="{{ icon_url | escape }}" width="22" height="22" alt=""></span>
+      <section class="links" aria-labelledby="links-title">
+        <h2 id="links-title">Find me online</h2>
+        <div class="link-list">
+          {% for link in site.data.links.links %}
+          <a class="link-card" href="{{ link.url | escape }}">
+            {% if link.icon %}
+              {% if link.icon contains '://' %}
+                {% assign icon_url = link.icon %}
               {% else %}
-              <span class="link-number" aria-hidden="true">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>
+                {% assign icon_url = link.icon | relative_url %}
               {% endif %}
-              <span class="link-content">
-                <span class="link-title">{{ link.title | escape }}</span>
-                <span class="link-description">{{ link.description | escape }}</span>
-              </span>
-              <span class="link-label">{{ link.label | escape }}</span>
-              <span class="link-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M8 6h10v10"/></svg></span>
-            </a>
-            {% endfor %}
-          </div>
-        </section>
-      </main>
-
-      <footer class="footer">
-        <span>© {{ site.time | date: '%Y' }} {{ site.data.links.name | escape }}</span>
-        <span>Thanks for stopping by <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/></svg></span>
-      </footer>
-    </div>
+            <span class="link-icon" aria-hidden="true"><img src="{{ icon_url | escape }}" width="22" height="22" alt=""></span>
+            {% else %}
+            <span class="link-number" aria-hidden="true">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>
+            {% endif %}
+            <span class="link-content">
+              <span class="link-title">{{ link.title | escape }}</span>
+              <span class="link-description">{{ link.description | escape }}</span>
+            </span>
+            <span class="link-label">{{ link.label | escape }}</span>
+            <span class="link-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M8 6h10v10"/></svg></span>
+          </a>
+          {% endfor %}
+        </div>
+      </section>
+    </main>
   </body>
 </html>
