@@ -1,5 +1,6 @@
 name: lemisieur
 initials: LM
+avatar: https://github.com/lemisieur.png
 eyebrow: A little corner of the internet
 bio: A place to find me and what I'm working on.
 
@@ -8,13 +9,16 @@ links:
     description: Find me and my projects on GitHub.
     url: https://github.com/lemisieur
     label: Profile
+    icon: /assets/icons/code.svg
   - title: lemisieur services
     description: Explore the organization on GitHub.
     url: https://github.com/lemisieur-services
     label: Organization
+    icon: /assets/icons/projects.svg
 
   # Add more links like this:
   # - title: Say hello
   #   description: Get in touch by email.
   #   url: mailto:hello@example.com
   #   label: Email
+  #   icon: /assets/icons/mail.svg
