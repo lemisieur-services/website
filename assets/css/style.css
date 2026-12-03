@@ -73,25 +73,6 @@ img.avatar {
   display: block;
 }
 
-.eyebrow {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 9px;
-  margin: 0 0 19px;
-  color: #bcbcc9;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: .14em;
-  text-transform: uppercase;
-}
-
-.eyebrow-line {
-  width: 20px;
-  height: 1px;
-  background: #bcbcc9;
-}
-
 h1 {
   margin: 0;
   font-family: Georgia, "Times New Roman", serif;
@@ -104,13 +85,6 @@ h1 {
 h1 span {
   color: #d6d6e5;
   font-style: italic;
-}
-
-.intro-copy {
-  margin: 24px auto 0;
-  color: #aaaab5;
-  font-size: 16px;
-  line-height: 1.7;
 }
 
 .links h2 {
@@ -244,22 +218,12 @@ h1 span {
     border-radius: 22px;
   }
 
-  .eyebrow {
-    margin-bottom: 10px;
-  }
-
   h1 {
     font-size: clamp(32px, 9vw, 40px);
   }
 
   h1 br {
     display: none;
-  }
-
-  .intro-copy {
-    margin-top: 12px;
-    font-size: 15px;
-    line-height: 1.5;
   }
 
   .links h2 {
@@ -297,16 +261,10 @@ h1 span {
   }
 
   .avatar {
-    grid-row: 1 / 4;
     width: 76px;
     height: 76px;
     margin: 0;
     border-radius: 22px;
-  }
-
-  .eyebrow {
-    justify-content: flex-start;
-    margin-bottom: 6px;
   }
 
   h1 {
@@ -315,12 +273,6 @@ h1 span {
 
   h1 br {
     display: none;
-  }
-
-  .intro-copy {
-    margin: 8px 0 0;
-    font-size: 15px;
-    line-height: 1.4;
   }
 
   .links h2 {

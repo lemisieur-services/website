@@ -5,10 +5,11 @@ Jekyll, which GitHub Pages supports out of the box.
 
 ## Edit the page
 
-Edit [`_data/links.yml`](_data/links.yml) to change the name, introduction, and
-links. Each link has a `title`, `description`, `url`, and short `label`. Links
-appear in the order listed; add or remove entries as needed. Use full URLs such
-as `https://example.com`, or a `mailto:` URL for email.
+Edit [`_data/links.yml`](_data/links.yml) to change the name and links. The `bio`
+is used as the page's description for search engines. Each link has a `title`,
+`description`, `url`, and short `label`. Links appear in the order listed; add
+or remove entries as needed. Use full URLs such as `https://example.com`, or a
+`mailto:` URL for email.
 
 `avatar` controls the profile image and browser icon; it defaults to your GitHub
 avatar, which updates when you change it on GitHub. Remove `avatar` to show the
