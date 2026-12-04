@@ -6,30 +6,20 @@ bio: A place to find me and what I'm working on.
 links:
   - title: GitHub
     description: Find me and my projects on GitHub.
-    url: https://github.com/lemisieur
+    url: https://github.com/lemisieur-services
     label: Profile
     icon: /assets/icons/code.svg
   # Replace the example.com URLs below with your actual profile links.
   - title: LinkedIn
     description: Connect with me on LinkedIn.
-    url: https://example.com/linkedin
+    url: https://www.linkedin.com/in/poulinjf
     label: Placeholder
     icon: /assets/icons/linkedin.svg
   - title: Threads
     description: Follow me on Threads.
-    url: https://example.com/threads
+    url: https://www.threads.com/@lemisieur
     label: Placeholder
     icon: /assets/icons/threads.svg
-  - title: YouTube
-    description: Watch my videos on YouTube.
-    url: https://example.com/youtube
-    label: Placeholder
-    icon: /assets/icons/video.svg
-  - title: Apple Music
-    description: Listen with me on Apple Music.
-    url: https://example.com/apple-music
-    label: Placeholder
-    icon: /assets/icons/music.svg
 
   # Add more links like this:
   # - title: Say hello
